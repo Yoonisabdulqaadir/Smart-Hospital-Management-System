@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 248 250 252;
+  --surface: 255 255 255;
+  --border: 226 232 240;
+  --text: 15 23 42;
+  --muted: 71 85 105;
+  --brand: 11 79 108;
+  --success: 76 181 174;
+  --alert: 255 107 107;
+}
+
+.dark {
+  --bg: 26 30 43;
+  --surface: 36 41 58;
+  --border: 71 85 105;
+  --text: 226 232 240;
+  --muted: 148 163 184;
+  --brand: 94 200 192;
+  --success: 94 200 192;
+  --alert: 255 138 138;
+}
+
+* {
+  @apply border-border;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  @apply bg-bg text-text antialiased;
+}
+
+.card-vigma {
+  @apply rounded-panel border border-border bg-surface p-5 shadow-soft transition-all duration-200 ease-in-out;
+}
+
+.card-vigma:hover {
+  transform: translateY(-2px);
+}
+
+.input-vigma {
+  @apply w-full rounded-field border border-border bg-transparent px-4 py-2.5 text-sm outline-none transition-all duration-200;
+}
+
+.input-vigma:focus {
+  @apply border-brand ring-2 ring-brand/25;
+}
+
+.btn-primary {
+  @apply rounded-action bg-brand px-4 py-2 text-sm font-semibold text-white transition-all duration-200 ease-in-out hover:scale-[1.02] hover:opacity-95;
+}
+
+.btn-secondary {
+  @apply rounded-action border border-border bg-surface px-4 py-2 text-sm font-semibold text-text transition-all duration-200 ease-in-out hover:scale-[1.02] hover:border-brand/50;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, rgba(148, 163, 184, 0.12) 25%, rgba(148, 163, 184, 0.22) 50%, rgba(148, 163, 184, 0.12) 75%);
+  background-size: 900px 120px;
+  animation: shimmer 1.8s linear infinite;
+}
